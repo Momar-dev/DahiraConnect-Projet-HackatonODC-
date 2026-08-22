@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette Dahira : 3 verts, du plus foncé au plus clair */
+  --color-dahira-dark: #104325;    /* Vert le plus foncé : sidebar, survols, textes forts */
+  --color-dahira-primary: #1A6B3C; /* Vert principal : boutons, accents, liens */
+  --color-dahira-light: #E6F4EA;   /* Vert le plus clair : fonds, badges, états actifs */
+
+  --text-xxs: 0.6875rem;
+  --text-xxs--line-height: 1rem;
+
+  --animate-fadeIn: fadeIn 0.3s ease-out;
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
